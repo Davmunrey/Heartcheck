@@ -19,7 +19,7 @@ passlib[bcrypt]>=1.7.4,<2
 # passlib 1.7.x (último release) sigue acoplado a la API antigua de bcrypt;
 # bcrypt>=4 expone módulos sin __about__ y rompe `passlib.handlers.bcrypt`.
 # Pinear hasta que passlib publique 2.x o se migre a argon2/bcrypt directo.
-bcrypt>=3.2.0,<4
+bcrypt>=5.0.0,<6
 PyJWT>=2.8.0,<3
 cryptography>=46.0.6,<47
 email-validator>=2.0.0,<3
