@@ -24,7 +24,7 @@ jobs:
     env:
       PY: apps/ml-api/.venv/bin/python
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Verify GPU available
         run: python -c "import torch; assert torch.cuda.is_available(), 'No GPU detected -- aborting training job'"
       - name: Install backend deps
